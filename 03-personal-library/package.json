@@ -17,7 +17,7 @@
     "express-validator": "^7.3.2",
     "mocha": "^11.8.0",
     "mongodb": "^7.10.1",
-    "mongoose": "^9.13.1",
+    "mongoose": "^9.13.4",
     "nocache": "^4.0.0"
   },
   "devDependencies": {
